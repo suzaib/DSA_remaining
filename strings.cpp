@@ -598,7 +598,7 @@ vector<int> zArr(const string &s){
 //The hash function is as follows : suppose you have "bca" then the hash will be 2*(10^2)+3*(10^1)+1*(10^0)
 int hash(const string &s){
     int n=s.size();
-    long long hash=0;
+    long long hash=0;   
     for(char c:s) hash+=(c-'a'+1)+hash*10;
     return hash;
 }
