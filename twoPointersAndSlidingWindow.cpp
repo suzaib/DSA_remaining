@@ -693,6 +693,18 @@ int noOfSubstrHavingAllElements(string str){
 //Time Complexity will be O(n)
 
 
+//Longest Repeating Character Replacement (LeetCode 424)
+//Brute Force
+//Find all subsequences with different characters upto k and update answer at each round
+int longestRepCharReplacement_brute(const string &s,const int k){
+    int n=s.size();
+    int maxLen=1;
+    for(int i=0;i<n;i++){
+        for(int j=i;j<n;j++){
+            if()
+        }
+    }
+}
 //Lecture 8
 //Lecture 9
 //Lecture 10
